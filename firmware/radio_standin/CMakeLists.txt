@@ -46,6 +46,7 @@ target_link_directories(${CMAKE_PROJECT_NAME} PRIVATE
 target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     Core/Src/standin.c
     Core/Src/pwm_capture.c
+    Core/Src/encoder_monitor.c
 )
 
 # Add include paths
@@ -69,7 +70,7 @@ target_link_libraries(${CMAKE_PROJECT_NAME}
 )
 
 # Keep symbols in the optimized measurement build; application code is warning-clean.
-set_source_files_properties(Core/Src/standin.c Core/Src/pwm_capture.c PROPERTIES COMPILE_OPTIONS "-Wextra;-Werror")
+set_source_files_properties(Core/Src/standin.c Core/Src/pwm_capture.c Core/Src/encoder_monitor.c PROPERTIES COMPILE_OPTIONS "-Wextra;-Werror")
 target_compile_options(${CMAKE_PROJECT_NAME} PRIVATE $<$<CONFIG:Release>:-g3>)
 add_custom_command(TARGET ${CMAKE_PROJECT_NAME} POST_BUILD
     COMMAND ${CMAKE_OBJCOPY} -O ihex $<TARGET_FILE:${CMAKE_PROJECT_NAME}> radio_standin.hex

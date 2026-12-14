@@ -1,0 +1,93 @@
+{
+  "inventory_root": "C:\\src\\personal-repos\\toolpath-studio-inventory",
+  "attempts": [
+    {
+      "tier": "environment",
+      "root": "C:\\src\\personal-repos\\toolpath-studio-inventory",
+      "result": "selected"
+    }
+  ],
+  "passed": false,
+  "project": "led-keeper",
+  "revision": "LP1",
+  "issues": [
+    {
+      "code": "unavailable",
+      "subject": "electronics/5mm-single-color-led-assortment",
+      "message": "Item is not available in_stock"
+    },
+    {
+      "code": "inventory",
+      "subject": "stock/makera-single-sided-pcb-150x100x1-5",
+      "message": "Missing item: stock/makera-single-sided-pcb-150x100x1-5"
+    },
+    {
+      "code": "unavailable",
+      "subject": "tooling/makera-metal-engraving-30deg-0-2",
+      "message": "Item is not available in_stock"
+    },
+    {
+      "code": "unavailable",
+      "subject": "tooling/makera-tin-corn-0-8x5-5",
+      "message": "Item is not available in_stock"
+    },
+    {
+      "code": "quantity",
+      "subject": "electronics/5mm-single-color-led-assortment",
+      "message": "Available quantity is unknown"
+    },
+    {
+      "code": "quantity",
+      "subject": "tooling/makera-metal-engraving-30deg-0-2",
+      "message": "Available quantity is unknown"
+    },
+    {
+      "code": "quantity",
+      "subject": "tooling/makera-tin-corn-0-8x5-5",
+      "message": "Available quantity is unknown"
+    },
+    {
+      "code": "unavailable",
+      "subject": "machines/makera-carvera-air",
+      "message": "Item is not available in_stock"
+    },
+    {
+      "code": "process",
+      "subject": "planned-local-pcb",
+      "message": "Machine does not list the requested process"
+    },
+    {
+      "code": "material",
+      "subject": "planned-local-pcb",
+      "message": "Machine does not list the requested material/process combination"
+    },
+    {
+      "code": "envelope",
+      "subject": "planned-local-pcb",
+      "message": "Usable machine envelope is unknown"
+    },
+    {
+      "code": "bom_reference",
+      "subject": "planned-local-pcb",
+      "message": "Missing valid BOM line for stock/makera-single-sided-pcb-150x100x1-5"
+    },
+    {
+      "code": "material_stock",
+      "subject": "planned-local-pcb",
+      "message": "Operation must reference BOM stock with matching material"
+    }
+  ],
+  "evidence_sha256": {
+    "C:\\src\\personal-repos\\toolpath-studio-inventory\\index.yaml": "fa7f6ab24892a981f28407a1a05d0ff95588597785ca9490c29540f3951ad6d6",
+    "C:\\src\\personal-repos\\icom-ctcss-board\\docs\\verification\\led-keeper-lp1\\inventory-request.json": "ea150f52ee5bfbacbcdd90eb93d3d38ba4d833f966d6681adc2d83180f5c25ff",
+    "C:\\src\\personal-repos\\toolpath-studio-inventory\\electronics\\index.yaml": "cf33ba643a7e2c6f7094cf90aaa774a0850841a93c2d862ffbf5de3c1ac93bbf",
+    "C:\\src\\personal-repos\\toolpath-studio-inventory\\electronics\\5mm-single-color-led-assortment\\specs.yaml": "07aa5f37b589f148be1a1ac9ff62ef139a075637290965cb73d260566f58682a",
+    "C:\\src\\personal-repos\\toolpath-studio-inventory\\stock\\index.yaml": "9c7b7fecf42c9b85dca7d75ed9d2046d47dee5fb03ccb11e23cd6397913a3ad8",
+    "C:\\src\\personal-repos\\toolpath-studio-inventory\\tooling\\index.yaml": "24dcc0b79c9786795acbefa2092e31752be065687d0c64532d4661e95a004c5f",
+    "C:\\src\\personal-repos\\toolpath-studio-inventory\\tooling\\makera-metal-engraving-30deg-0-2\\specs.yaml": "9d04f59317be0018f823f57ba7acd3d30aa7ec0c4e0df760deb3a34a7693b2a9",
+    "C:\\src\\personal-repos\\toolpath-studio-inventory\\tooling\\makera-tin-corn-0-8x5-5\\specs.yaml": "13e127de2c055793d17f9f20d1468c736920d84813570578f45d828fa9e81745",
+    "C:\\src\\personal-repos\\toolpath-studio-inventory\\machines\\index.yaml": "e2840480d6388fa22f7b9b7a1e1acb54ff1ae40914b65b22dfafd49dc7b480c1",
+    "C:\\src\\personal-repos\\toolpath-studio-inventory\\machines\\makera-carvera-air\\specs.yaml": "e4016ad77bba1bf0ffb05f7a57ba3a8ce821edd0bbae72143b2c1bd52080bf6d"
+  },
+  "limits": "Recorded stock/capability check only; no reservation, nesting, collision, electrical, CAM/slicer, laser process or physical qualification."
+}

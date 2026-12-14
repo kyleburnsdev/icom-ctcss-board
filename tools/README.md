@@ -1,5 +1,18 @@
 # Engineering tools
 
+## LP1 LED keeper PCB
+
+The [LP1 native design notes](../electronics/led-keeper-lp1/README.md) document
+`finish-led-keeper-pcb.py` (KiCad 10 native PCB API), `check-led-keeper-fit.py`
+(read-only FreeCADCmd 1.1 check) and `verify-render-led-keeper.py` (native export
+verification, illustrations and 1:1 paper template). They retain the existing C1
+printed keeper. The [assembly guide](../docs/led-keeper-lp1-guide.md) distinguishes
+the checked PCB/CAM design from physical tests still pending.
+The [Carvera CAM guide](../docs/led-keeper-lp1-cam-guide.md) documents
+`prepare-led-keeper-cam.py`, `build-led-keeper-cam.py` (Robust native CAM) and
+`verify-led-keeper-cam.py`, using the pinned OEM Carvera post and one copper-up
+setup without a jig.
+
 ## Populated-board learning guide
 
 Regenerate the November 16 illustrated guide from retained evidence with

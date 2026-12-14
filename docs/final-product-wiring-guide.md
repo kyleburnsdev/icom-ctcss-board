@@ -1,6 +1,13 @@
 # Wiring the final Icom CTCSS interface
 
-Revision W1.2 · 2026-11-16 · six harnesses, **30 populated PCB contacts**, and one local encoder ground jumper.
+Revision W1.4 · 2026-11-19 · six harnesses, **30 populated PCB contacts**, and one local encoder ground jumper.
+
+**J2 built wiring, reported November 19:** the radio-side GX16-to-DuPont harness
+uses unshielded **24 AWG hookup wire**. Pin 4 is **pink**; pin 7 is **brown**.
+The J2 schedule and drawing record this construction. Other listed J2 colors
+are retained from the prior schedule. J1 construction has not been reported.
+Color and gauge changes do not change pin functions. Continuity testing of this
+completed harness is still pending.
 
 Start with the assembled, unpowered carrier PCB, the **already-owned connectors**,
 the owned MIC/RADIO GX16-8 adapters and WWZMDiB EC11, the accepted **Grove LCD RGB
@@ -257,14 +264,14 @@ the braid's AWG. Use one conductor per female crimp throughout.
 
 | Wire ID / PCB pin | Function | Off-board termination | Recommended color | AWG |
 | --- | --- | --- | --- | --- |
-| `J2-1` | `/MIC_AUDIO` | RADIO adapter: contact mapped to Icom pin 1 (microphone audio) | White | 26 |
+| `J2-1` | `/MIC_AUDIO` | RADIO adapter: contact mapped to Icom pin 1 (microphone audio) | White | 24 |
 | `J2-2` | `+8V` | RADIO adapter: contact mapped to Icom pin 2 (nominal +8 V) | Orange | 24 |
-| `J2-3` | `/UP_DOWN` | RADIO adapter: contact mapped to Icom pin 3 (up/down pass-through) | Yellow | 26 |
-| `J2-4` | `/PIN4_SPARE` | RADIO adapter: contact mapped to Icom pin 4 (pin 4 pass-through) | Gray | 26 |
-| `J2-5` | `/RADIO_PTT` | RADIO adapter: contact mapped to Icom pin 5 (PTT) | Blue | 26 |
+| `J2-3` | `/UP_DOWN` | RADIO adapter: contact mapped to Icom pin 3 (up/down pass-through) | Yellow | 24 |
+| `J2-4` | `/PIN4_SPARE` | RADIO adapter: contact mapped to Icom pin 4 (pin 4 pass-through) | Pink | 24 |
+| `J2-5` | `/RADIO_PTT` | RADIO adapter: contact mapped to Icom pin 5 (PTT) | Blue | 24 |
 | `J2-6` | `GND` | RADIO adapter: contact mapped to Icom pin 6 (PTT/power return) | Black | 24 |
-| `J2-7` | `GND` | RADIO adapter: contact mapped to Icom pin 7 (audio shield/return) | Shield + black sleeve | 26 pigtail |
-| `J2-8` | `/PIN8_PASS` | RADIO adapter: contact mapped to Icom pin 8 (pin 8 pass-through) | Violet | 26 |
+| `J2-7` | `GND` | RADIO adapter: contact mapped to Icom pin 7 (audio shield/return) | Brown | 24 |
+| `J2-8` | `/PIN8_PASS` | RADIO adapter: contact mapped to Icom pin 8 (pin 8 pass-through) | Violet | 24 |
 
 #### J3 connection schedule
 
@@ -319,7 +326,15 @@ J1-5 is the microphone switch input; J2-5 is the radio PTT output. They must not
 be joined directly, or the firmware PTT control is bypassed. J2-5 is not an
 Arduino pin to drive externally.
 
-Use the shielded cable core for pin 1, and its shield/drain for the pin-7 return
+**For the built J2 harness:** pin 7 is the brown 24 AWG audio-return conductor,
+not a shield. Keep it connected at both ends, separate from the pin-6 return.
+Keep the pin-1 audio wire and brown pin-7 return together (preferably twisted),
+short and away from PWM/LCD/control wiring. Audio/RF pickup with this unshielded
+construction remains a radio-test item; continuity does not establish shielding.
+Do not add a metal-shell bond.
+
+**Shielded-cable recommendation for J1 or a future harness:**
+use the shielded cable core for pin 1, and its shield/drain for the pin-7 return
 at each end of that internal leg. This preserves the connector's designated
 audio-ground path. Do not leave pin 7 open under a blanket 'ground one end only'
 rule. Keep pin 6 as its own return conductor even though 6/7 meet on the PCB.
@@ -350,12 +365,15 @@ right-hand view. The callouts show where to attach the blue, yellow, violet and
 black leads and the short black ground jumper. No photo or factory markings are
 needed for the identification procedure below.
 
-On the usual EC11 arrangement, the middle terminal of the three is common C.
-Confirm that one role before soldering: with the meter between the middle and
-each outer terminal in turn, rotate slowly and observe both paths opening and
-closing. If the readings do not establish the common, check all three pairs
-through intermediate shaft positions using the procedure below. Assign the two
-outer channels A/B as shown; they can swap if clockwise selection is reversed.
+**Measured on this encoder, November 19:** in the rear view with shaft away,
+switch pair above and rotation row below, the row is **B – C – A** from left to
+right. Connect **left B → J3-2 yellow**, **center C → J3-5 black**, and
+**right A → J3-1 blue**. Both labelled rotation directions were measured with
+the NUCLEO: five cycles each, opposite order, no invalid transitions or lost
+records. The push switch passed released HIGH, held LOW, released HIGH.
+See the [physical identification record](verification/encoder-pin-identification/2026-11-19/README.md).
+These are the measured project A/B assignments for clockwise increase with the
+current firmware, not an assertion of factory markings on other EC11 samples.
 The two terminals on the opposite side are the push switch: pressing the shaft
 closes their connection, releasing opens it. Either switch terminal may take the
 violet wire; the other takes the jumper to C. Do not confuse the mounting ears
@@ -365,9 +383,8 @@ with these five electrical terminals.
 
 **For soldering, use the terminal/rear view with the shaft pointing away from
 you.** Orient the two switch terminals at the top and the three rotation
-terminals at the bottom. Side ears are mounting features. The starred rotation
-labels are a reference assignment: confirm common C with the meter procedure
-below, then assign the two outside rotation contacts A/B and check direction.
+terminals at the bottom. Side ears are mounting features. The rotation labels
+match the measured project assignment for this sample: **B, C, A** left to right.
 S1/S2 are interchangeable names for the normally-open push-switch contacts.
 This makes the black C-to-S2 jumper visible at the actual device end.
 
@@ -375,8 +392,9 @@ The body view illustrates a common 3+2-terminal arrangement, using the documente
 [Bourns PEC11R-4 rear-facing example](https://www.bourns.com/docs/product-datasheets/pec11r.pdf)
 (product dimensions, page 2) as a geometric reference. It is not a Bourns pinout
 attributed to the generic WWZMDiB EC11. Apply it after the measured terminal
-groups match: if the physical common is elsewhere, retain the electrical
-C/A/B/S1/S2 connections below and annotate your device's measured view.
+groups match. Dimensions remain illustrative. The November 19 measurements
+establish the functional contact map for the tested owned sample; replacement
+encoders still require their own contact/direction check.
 
 ![Encoder functional contacts and the required local ground jumper](images/wiring/encoder.png)
 
@@ -514,7 +532,7 @@ These limits do not apply indiscriminately to the populated PCB or powered devic
 
 | Harness | Required tests before plugging it in |
 | --- | --- |
-| H1, H2 | Each of eight header cavities reaches only its mapped functional Icom contact. Prove pin 2 power, 5 PTT, 6 return and 7 shield individually. Include shell/bond checks from adapter worksheet. Shield is continuous and no strand reaches audio core or another lug. |
+| H1, H2 | Each of eight header cavities reaches only its mapped functional Icom contact. Prove pin 2 power, 5 PTT, 6 return and 7 audio return individually. On built J2, pin 7 is brown unshielded 24 AWG. Include shell/bond checks from adapter worksheet. Where shielded cable is used, its shield is continuous and no strand reaches audio core or another lug. |
 | H3 | J3-4 has no terminal. J3-5 reaches C and S2. S1 reaches J3-3; pressing closes J3-3 to J3-5, release opens. A and B reach J3-1 and J3-2. Turn slowly and observe their closures to common. |
 | H4 | Unplug the display for cable-only testing. J4-1→Grove GND/4, J4-2→VCC/3, J4-3→SDA/2 and J4-4→SCL/1. Check all other pairs isolated, then reconnect display with power still off. |
 | H5 | Bypass position: J5-1 to J5-2 near-zero; normal/tone position: open. No connection to unused throw or switch mounting hardware unless the exact device intentionally bonds it. |

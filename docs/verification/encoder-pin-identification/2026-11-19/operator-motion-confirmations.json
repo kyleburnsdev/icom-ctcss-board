@@ -1,0 +1,7 @@
+{
+  "first_clockwise_capture": "Operator was distracted and may have missed the capture window; no movement was recorded. This capture does not establish a wiring fault.",
+  "repeat_clockwise_capture": "Operator confirmed: Done—turned clockwise about five clicks. Confirmation arrived while repeat capture was active.",
+  "direction_convention": "Clockwise viewed from knob/front; encoder rear view has shaft away, two switch lugs above, three rotation lugs below.",
+  "rewired_clockwise": "Operator confirmed clockwise about five clicks during active 60-second capture.",
+  "rewired_counterclockwise": "Operator confirmed counterclockwise about five clicks during active 60-second capture."
+}

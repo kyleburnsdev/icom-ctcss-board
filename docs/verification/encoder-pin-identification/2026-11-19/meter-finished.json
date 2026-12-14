@@ -1,0 +1,135 @@
+{
+  "started_utc": "2026-11-19T12:42:07.093062+00:00",
+  "action": "finish",
+  "status": "dcv_restored",
+  "queries": [
+    {
+      "command": "*IDN?",
+      "started_utc": "2026-11-19T12:42:07.108942+00:00",
+      "raw": "OWON,XDM1251,[redacted],V1.0.1.0.4\n",
+      "roundtrip_s": 0.015000000013969839
+    },
+    {
+      "command": "FUNC1?",
+      "started_utc": "2026-11-19T12:42:07.133369+00:00",
+      "raw": "\"RES\"\n",
+      "roundtrip_s": 0.03200000000651926
+    },
+    {
+      "command": "FUNC2?",
+      "started_utc": "2026-11-19T12:42:07.152682+00:00",
+      "raw": "\"NONE\"\n",
+      "roundtrip_s": 0.015000000013969839
+    },
+    {
+      "command": "AUTO?",
+      "started_utc": "2026-11-19T12:42:07.172639+00:00",
+      "raw": "1\n",
+      "roundtrip_s": 0.015999999945051968
+    },
+    {
+      "command": "RATE?",
+      "started_utc": "2026-11-19T12:42:07.192890+00:00",
+      "raw": "S\n",
+      "roundtrip_s": 0.015000000013969839
+    },
+    {
+      "command": "RANGE?",
+      "started_utc": "2026-11-19T12:42:07.202889+00:00",
+      "raw": "100 M\u03a9\n",
+      "roundtrip_s": 0.01600000006146729
+    },
+    {
+      "command": "CALC:FUNC?",
+      "started_utc": "2026-11-19T12:42:07.222899+00:00",
+      "raw": "NONe\n",
+      "roundtrip_s": 0.015999999945051968
+    },
+    {
+      "command": "CALC:NULL:OFFS?",
+      "started_utc": "2026-11-19T12:42:07.232573+00:00",
+      "raw": "+0.000000E+00\n",
+      "roundtrip_s": 0.015000000013969839
+    },
+    {
+      "command": "FUNC1?",
+      "started_utc": "2026-11-19T12:42:07.253231+00:00",
+      "raw": "\"VOLT\"\n",
+      "roundtrip_s": 0.01600000006146729
+    },
+    {
+      "command": "FUNC2?",
+      "started_utc": "2026-11-19T12:42:07.272423+00:00",
+      "raw": "\"NONE\"\n",
+      "roundtrip_s": 0.030999999959021807
+    },
+    {
+      "command": "AUTO?",
+      "started_utc": "2026-11-19T12:42:07.292288+00:00",
+      "raw": "1\n",
+      "roundtrip_s": 0.015999999945051968
+    },
+    {
+      "command": "RATE?",
+      "started_utc": "2026-11-19T12:42:07.311936+00:00",
+      "raw": "S\n",
+      "roundtrip_s": 0.015000000013969839
+    },
+    {
+      "command": "RANGE?",
+      "started_utc": "2026-11-19T12:42:07.322194+00:00",
+      "raw": "100 mV\n",
+      "roundtrip_s": 0.01600000006146729
+    },
+    {
+      "command": "CALC:FUNC?",
+      "started_utc": "2026-11-19T12:42:07.342718+00:00",
+      "raw": "NONe\n",
+      "roundtrip_s": 0.015999999945051968
+    },
+    {
+      "command": "CALC:NULL:OFFS?",
+      "started_utc": "2026-11-19T12:42:07.352721+00:00",
+      "raw": "+0.000000E+00\n",
+      "roundtrip_s": 0.015000000013969839
+    }
+  ],
+  "writes": [
+    {
+      "utc": "2026-11-19T12:42:07.252226+00:00",
+      "command": "CONF:VOLT:DC AUTO"
+    },
+    {
+      "utc": "2026-11-19T12:42:07.253231+00:00",
+      "command": "RATE S"
+    }
+  ],
+  "dcv_restored": true,
+  "port": "COM15",
+  "script_sha256": "64ca4a1466af9cf4cc29ebefd7d2ef7fd9ba89a9c8ac07e9a30b1c0fcb0a7b79",
+  "identity": {
+    "manufacturer": "OWON",
+    "model": "XDM1251",
+    "firmware": "V1.0.1.0.4"
+  },
+  "before": {
+    "function": "\"RES\"",
+    "secondary": "\"NONE\"",
+    "auto": "1",
+    "rate": "S",
+    "range": "100 M\u03a9",
+    "math": "NONe",
+    "offset": "+0.000000E+00"
+  },
+  "after": {
+    "function": "\"VOLT\"",
+    "secondary": "\"NONE\"",
+    "auto": "1",
+    "rate": "S",
+    "range": "100 mV",
+    "math": "NONe",
+    "offset": "+0.000000E+00"
+  },
+  "session_closed": true,
+  "finished_utc": "2026-11-19T12:42:07.376905+00:00"
+}

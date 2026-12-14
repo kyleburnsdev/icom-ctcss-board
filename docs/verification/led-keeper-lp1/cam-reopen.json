@@ -1,0 +1,74 @@
+{
+  "freecad": [
+    "1",
+    "1",
+    "1",
+    "20260414 (Git shallow)",
+    "Unknown",
+    "2026/04/14 22:09:59",
+    "(HEAD detached at 0108fd4b4)",
+    "0108fd4b4850cc46e625b60e53cea7a7bbe69f8d"
+  ],
+  "source_sha256": "884d3dca7823055baafe34232948435869c8d6d17f9bb2ca36e22751c7a68dd4",
+  "jobs": {
+    "Job10_CopperIsolation": [
+      {
+        "name": "IsolateFourIndependentNets",
+        "commands": 1558,
+        "state": [
+          "Up-to-date"
+        ]
+      }
+    ],
+    "Job50_ComponentAndMountHoles": [
+      {
+        "name": "Bore_1p0",
+        "commands": 705,
+        "state": [
+          "Up-to-date"
+        ]
+      },
+      {
+        "name": "Bore_1p2",
+        "commands": 377,
+        "state": [
+          "Up-to-date"
+        ]
+      },
+      {
+        "name": "PocketTwoM3ClearanceHoles",
+        "commands": 280,
+        "state": [
+          "Up-to-date"
+        ]
+      }
+    ],
+    "Job60_TabbedSeparation": [
+      {
+        "name": "RetainTwoTabs",
+        "commands": 88,
+        "state": [
+          "Up-to-date"
+        ]
+      }
+    ]
+  },
+  "tags": {
+    "width_mm": 2.0,
+    "height_from_final_depth_mm": 0.65,
+    "positions": [
+      [
+        75.0,
+        36.6,
+        0.0
+      ],
+      [
+        75.0,
+        63.4,
+        0.0
+      ]
+    ]
+  },
+  "post": "makera_legacy",
+  "work_zero": "one copper-surface Z0; no jig, no flip"
+}

@@ -1,0 +1,252 @@
+{
+  "started_utc": "2026-11-19T12:36:00.178070+00:00",
+  "action": "prepare",
+  "status": "resistance_mode_left_for_operator",
+  "queries": [
+    {
+      "command": "*IDN?",
+      "started_utc": "2026-11-19T12:36:00.199790+00:00",
+      "raw": "OWON,XDM1251,[redacted],V1.0.1.0.4\n",
+      "roundtrip_s": 0.01600000006146729
+    },
+    {
+      "command": "FUNC1?",
+      "started_utc": "2026-11-19T12:36:00.222389+00:00",
+      "raw": "\"VOLT\"\n",
+      "roundtrip_s": 0.015999999945051968
+    },
+    {
+      "command": "FUNC2?",
+      "started_utc": "2026-11-19T12:36:00.232022+00:00",
+      "raw": "\"NONE\"\n",
+      "roundtrip_s": 0.015000000013969839
+    },
+    {
+      "command": "AUTO?",
+      "started_utc": "2026-11-19T12:36:00.251544+00:00",
+      "raw": "1\n",
+      "roundtrip_s": 0.01600000006146729
+    },
+    {
+      "command": "RATE?",
+      "started_utc": "2026-11-19T12:36:00.271851+00:00",
+      "raw": "S\n",
+      "roundtrip_s": 0.030999999959021807
+    },
+    {
+      "command": "RANGE?",
+      "started_utc": "2026-11-19T12:36:00.291383+00:00",
+      "raw": "100 mV\n",
+      "roundtrip_s": 0.0
+    },
+    {
+      "command": "CALC:FUNC?",
+      "started_utc": "2026-11-19T12:36:00.301383+00:00",
+      "raw": "NONe\n",
+      "roundtrip_s": 0.015999999945051968
+    },
+    {
+      "command": "CALC:NULL:OFFS?",
+      "started_utc": "2026-11-19T12:36:00.311389+00:00",
+      "raw": "+0.000000E+00\n",
+      "roundtrip_s": 0.015000000013969839
+    },
+    {
+      "command": "MEAS1?",
+      "started_utc": "2026-11-19T12:36:00.331905+00:00",
+      "raw": "-1.136447E-05\n",
+      "roundtrip_s": 0.01600000006146729
+    },
+    {
+      "command": "FUNC1?",
+      "started_utc": "2026-11-19T12:36:03.343094+00:00",
+      "raw": "\"RES\"\n",
+      "roundtrip_s": 0.015999999945051968
+    },
+    {
+      "command": "FUNC2?",
+      "started_utc": "2026-11-19T12:36:03.359876+00:00",
+      "raw": "\"NONE\"\n",
+      "roundtrip_s": 0.015000000013969839
+    },
+    {
+      "command": "AUTO?",
+      "started_utc": "2026-11-19T12:36:03.379870+00:00",
+      "raw": "1\n",
+      "roundtrip_s": 0.03200000000651926
+    },
+    {
+      "command": "RATE?",
+      "started_utc": "2026-11-19T12:36:03.399869+00:00",
+      "raw": "S\n",
+      "roundtrip_s": 0.015000000013969839
+    },
+    {
+      "command": "RANGE?",
+      "started_utc": "2026-11-19T12:36:03.419882+00:00",
+      "raw": "100 \u03a9\n",
+      "roundtrip_s": 0.0
+    },
+    {
+      "command": "CALC:FUNC?",
+      "started_utc": "2026-11-19T12:36:03.429888+00:00",
+      "raw": "NONe\n",
+      "roundtrip_s": 0.015999999945051968
+    },
+    {
+      "command": "CALC:NULL:OFFS?",
+      "started_utc": "2026-11-19T12:36:03.440408+00:00",
+      "raw": "+0.000000E+00\n",
+      "roundtrip_s": 0.015000000013969839
+    },
+    {
+      "command": "MEAS1?",
+      "started_utc": "2026-11-19T12:36:03.459922+00:00",
+      "raw": "+1.548441E-01\n",
+      "roundtrip_s": 0.03200000000651926
+    },
+    {
+      "command": "MEAS1?",
+      "started_utc": "2026-11-19T12:36:03.980710+00:00",
+      "raw": "+1.589067E-01\n",
+      "roundtrip_s": 0.015000000013969839
+    },
+    {
+      "command": "MEAS1?",
+      "started_utc": "2026-11-19T12:36:04.500456+00:00",
+      "raw": "+1.551022E-01\n",
+      "roundtrip_s": 0.01600000006146729
+    },
+    {
+      "command": "MEAS1?",
+      "started_utc": "2026-11-19T12:36:05.020598+00:00",
+      "raw": "+1.558236E-01\n",
+      "roundtrip_s": 0.015999999945051968
+    },
+    {
+      "command": "MEAS1?",
+      "started_utc": "2026-11-19T12:36:05.540130+00:00",
+      "raw": "+1.537312E-01\n",
+      "roundtrip_s": 0.015999999945051968
+    },
+    {
+      "command": "MEAS1?",
+      "started_utc": "2026-11-19T12:36:06.059894+00:00",
+      "raw": "+1.540959E-01\n",
+      "roundtrip_s": 0.015000000013969839
+    },
+    {
+      "command": "MEAS1?",
+      "started_utc": "2026-11-19T12:36:06.579536+00:00",
+      "raw": "+1.575984E-01\n",
+      "roundtrip_s": 0.01600000006146729
+    },
+    {
+      "command": "MEAS1?",
+      "started_utc": "2026-11-19T12:36:07.099720+00:00",
+      "raw": "+1.545291E-01\n",
+      "roundtrip_s": 0.030999999959021807
+    },
+    {
+      "command": "FUNC1?",
+      "started_utc": "2026-11-19T12:36:07.118125+00:00",
+      "raw": "\"RES\"\n",
+      "roundtrip_s": 0.01600000006146729
+    },
+    {
+      "command": "FUNC2?",
+      "started_utc": "2026-11-19T12:36:07.138499+00:00",
+      "raw": "\"NONE\"\n",
+      "roundtrip_s": 0.015999999945051968
+    },
+    {
+      "command": "AUTO?",
+      "started_utc": "2026-11-19T12:36:07.158594+00:00",
+      "raw": "1\n",
+      "roundtrip_s": 0.015000000013969839
+    },
+    {
+      "command": "RATE?",
+      "started_utc": "2026-11-19T12:36:07.168272+00:00",
+      "raw": "S\n",
+      "roundtrip_s": 0.015999999945051968
+    },
+    {
+      "command": "RANGE?",
+      "started_utc": "2026-11-19T12:36:07.188330+00:00",
+      "raw": "100 \u03a9\n",
+      "roundtrip_s": 0.015000000013969839
+    },
+    {
+      "command": "CALC:FUNC?",
+      "started_utc": "2026-11-19T12:36:07.207741+00:00",
+      "raw": "NONe\n",
+      "roundtrip_s": 0.01600000006146729
+    },
+    {
+      "command": "CALC:NULL:OFFS?",
+      "started_utc": "2026-11-19T12:36:07.218566+00:00",
+      "raw": "+0.000000E+00\n",
+      "roundtrip_s": 0.015999999945051968
+    }
+  ],
+  "writes": [
+    {
+      "utc": "2026-11-19T12:36:00.341481+00:00",
+      "command": "CONF:RES AUTO"
+    },
+    {
+      "utc": "2026-11-19T12:36:00.342488+00:00",
+      "command": "RATE S"
+    }
+  ],
+  "dcv_restored": false,
+  "port": "COM15",
+  "script_sha256": "64ca4a1466af9cf4cc29ebefd7d2ef7fd9ba89a9c8ac07e9a30b1c0fcb0a7b79",
+  "identity": {
+    "manufacturer": "OWON",
+    "model": "XDM1251",
+    "firmware": "V1.0.1.0.4"
+  },
+  "before": {
+    "function": "\"VOLT\"",
+    "secondary": "\"NONE\"",
+    "auto": "1",
+    "rate": "S",
+    "range": "100 mV",
+    "math": "NONe",
+    "offset": "+0.000000E+00"
+  },
+  "shorted_tips_dcv_v": -1.136447e-05,
+  "resistance_state": {
+    "function": "\"RES\"",
+    "secondary": "\"NONE\"",
+    "auto": "1",
+    "rate": "S",
+    "range": "100 \u03a9",
+    "math": "NONe",
+    "offset": "+0.000000E+00"
+  },
+  "shorted_tips_ohm": [
+    0.1548441,
+    0.1589067,
+    0.1551022,
+    0.1558236,
+    0.1537312,
+    0.1540959,
+    0.1575984,
+    0.1545291
+  ],
+  "after": {
+    "function": "\"RES\"",
+    "secondary": "\"NONE\"",
+    "auto": "1",
+    "rate": "S",
+    "range": "100 \u03a9",
+    "math": "NONe",
+    "offset": "+0.000000E+00"
+  },
+  "handoff": "PCB must stay disconnected from every source; record checklist readings, then run finish before reconnecting power",
+  "session_closed": true,
+  "finished_utc": "2026-11-19T12:36:07.233642+00:00"
+}

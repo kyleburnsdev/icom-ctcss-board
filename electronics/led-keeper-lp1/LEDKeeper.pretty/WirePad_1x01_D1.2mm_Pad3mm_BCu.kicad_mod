@@ -1,0 +1,110 @@
+(footprint "WirePad_1x01_D1.2mm_Pad3mm_BCu"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Single 26 AWG wire termination, 1.2 mm drill and 3 mm bottom-only copper pad; insert and solder from rear, no connector required.")
+	(property "Reference" "REF**"
+		(at 0 -3 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "04bef4cc-2d57-42f5-a21c-c64d1ab5a015")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "WirePad_1x01_D1.2mm_Pad3mm_BCu"
+		(at 0 3 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c2fb2dec-158a-4705-8ec4-13cd703bc74e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "77ca357f-60c6-49be-9852-37ecee2ab29e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Generic connector, single row, 01x01, script generated"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f83c5a80-1410-422b-89cb-4a152259b9d3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.65 -1.65)
+		(end 1.65 1.65)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "338eb381-2a3c-402e-99b6-1068168764a0")
+	)
+	(fp_circle
+		(center 2.05 0)
+		(end 2.2 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "c2478c5f-fe07-4060-ad8c-922149b6d95b")
+	)
+	(fp_rect
+		(start -2 -2)
+		(end 2 2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "5e43b90d-3a74-4722-9c07-722c9ac7ee83")
+	)
+	(fp_poly
+		(pts
+			(xy -1.5 -0.75) (xy -0.75 -1.5) (xy 1.5 -1.5) (xy 1.5 1.5) (xy -1.5 1.5)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "a2ecebce-48a7-42e5-9088-5d0dd627c65f")
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 3 3)
+		(drill 1.2)
+		(layers "*.Cu" "B.Mask")
+		(remove_unused_layers yes)
+		(keep_end_layers no)
+		(uuid "b0224336-d66a-4a8e-80dd-9b56eddeb03e")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,179 @@
+{
+  "date": "2026-11-19",
+  "result": "Tested sample rear view left=B center=C right=A for product clockwise increase; push button passed high-low-high.",
+  "orientation": "Shaft away, switch pair above, three rotation lugs below. Motion labelled from knob/front view.",
+  "visual_review": "Both updated EC11 figures inspected; final common-jumper route adjusted to avoid crossing rotation wires and inspected again.",
+  "checks": "Documentation/net connectivity check passed 31 header positions, 38 local links. Five decoder tests passed before acquisition.",
+  "files": [
+    {
+      "path": "docs/verification/encoder-pin-identification/2026-11-19/button-held.json",
+      "bytes": 11423,
+      "sha256": "1c5601c878101f42a0b1629b4292bc3de41a3e9a977a6580cd25dc1dc40334c7"
+    },
+    {
+      "path": "docs/verification/encoder-pin-identification/2026-11-19/button-released-again.json",
+      "bytes": 11423,
+      "sha256": "d915e8cb774bb5b1411be7a9c63deb427e281e79ab6979257de3b67972a77a36"
+    },
+    {
+      "path": "docs/verification/encoder-pin-identification/2026-11-19/button-released.json",
+      "bytes": 15990,
+      "sha256": "0eabf9befd49d533aa9e0d20cc22fd43034458a44dce8727cd3a6b7349875dac"
+    },
+    {
+      "path": "docs/verification/encoder-pin-identification/2026-11-19/center-left-readback.json",
+      "bytes": 4946,
+      "sha256": "c300dc0058ac5004a035aa27ee975158530dc0a840b868bcdf01727ab354b5a4"
+    },
+    {
+      "path": "docs/verification/encoder-pin-identification/2026-11-19/encoder-clockwise-repeat.json",
+      "bytes": 392601,
+      "sha256": "881c25d81df21de3c5b3aa14011b4288d4c7c0f540abbb732d8c45df8b7192ba"
+    },
+    {
+      "path": "docs/verification/encoder-pin-identification/2026-11-19/encoder-clockwise.json",
+      "bytes": 132747,
+      "sha256": "5887b30f5be170fb9bf94757094bb575a8fc218c34a5c1027e1788163d42b8a6"
+    },
+    {
+      "path": "docs/verification/encoder-pin-identification/2026-11-19/encoder-idle.json",
+      "bytes": 15994,
+      "sha256": "9c2343123bda6cdbf6bc191c1d8fe93346039cb476255cb5198a9ac6bf660653"
+    },
+    {
+      "path": "docs/verification/encoder-pin-identification/2026-11-19/meter-finished.json",
+      "bytes": 3653,
+      "sha256": "995bfd3ac18f714f834387aaec1b8193f44dc16a90ff483026c269dd62b8097d"
+    },
+    {
+      "path": "docs/verification/encoder-pin-identification/2026-11-19/meter-preparation.json",
+      "bytes": 6962,
+      "sha256": "641c87f7bcca2d6a6420d3285a8e01a8876d1070feb9877022cce84f147fc014"
+    },
+    {
+      "path": "docs/verification/encoder-pin-identification/2026-11-19/monitor-image-manifest.json",
+      "bytes": 2054,
+      "sha256": "59f7b4d8dacc8a8eff8e26e1c8afe9f62ea7606830ca688eb5c0e7eaff72e5d2"
+    },
+    {
+      "path": "docs/verification/encoder-pin-identification/2026-11-19/nucleo-programming.log",
+      "bytes": 1734,
+      "sha256": "1d548ddec75f9d88643b3dbb3da799c0caa17fbef60accfe285b0ccb9c18937d"
+    },
+    {
+      "path": "docs/verification/encoder-pin-identification/2026-11-19/operator-motion-confirmations.json",
+      "bytes": 703,
+      "sha256": "0e8d58838c7c7b76afc84c1f2cfa1a7e430ac39b21b3ce80b85891efc04733f6"
+    },
+    {
+      "path": "docs/verification/encoder-pin-identification/2026-11-19/radio_standin.bin",
+      "bytes": 18972,
+      "sha256": "e848875693e23509dbad8b7344bb8ee26aa7ffefbe466d1502379949cca0f63d"
+    },
+    {
+      "path": "docs/verification/encoder-pin-identification/2026-11-19/radio_standin.hex",
+      "bytes": 53436,
+      "sha256": "7c884e4b176aa03e7e5917c530e4d18e82dd88f13634a9e6ccfc0705c890adfe"
+    },
+    {
+      "path": "docs/verification/encoder-pin-identification/2026-11-19/README.md",
+      "bytes": 7060,
+      "sha256": "29204f459f84fca8765885e568f6624bbc777ad21774fa364bdf790c301e2d03"
+    },
+    {
+      "path": "docs/verification/encoder-pin-identification/2026-11-19/rotation-rewired-clockwise.json",
+      "bytes": 264118,
+      "sha256": "714644a9c517446194f465b8094d54afb6ba7845438c1f8543bb70796c9423d3"
+    },
+    {
+      "path": "docs/verification/encoder-pin-identification/2026-11-19/rotation-rewired-counterclockwise.json",
+      "bytes": 264267,
+      "sha256": "433538d391b5a42bd0ab9b55db89034a259cf1688c09464fd910437c5de4fbc9"
+    },
+    {
+      "path": "docs/verification/encoder-pin-identification/2026-11-19/rotation-rewired-idle.json",
+      "bytes": 15721,
+      "sha256": "375514cd2b43dcd2d6b7744f702476ceb4cb6e65f91c19cf62e6ce4ed423032a"
+    },
+    {
+      "path": "docs/verification/encoder-pin-identification/2026-11-19/usb-only-monitor-final.json",
+      "bytes": 11421,
+      "sha256": "1e1fb802e30452dfa49c9b92d45e18c9a1c787fae3b4c1dda43a198f45fc3bec"
+    },
+    {
+      "path": "docs/verification/encoder-pin-identification/2026-11-19/usb-only-monitor.json",
+      "bytes": 11417,
+      "sha256": "b5307a6fdf7f0d9c3d38b3dc5fb312f97fd6545badd565815f5be463addf5fe1"
+    },
+    {
+      "path": "docs/final-product-wiring-guide.md",
+      "bytes": 41595,
+      "sha256": "c8f9c60c16916763207cdceaf2df936f44c4c24610ffffbac751c577caec0c98"
+    },
+    {
+      "path": "docs/encoder-identification-guide.md",
+      "bytes": 5452,
+      "sha256": "8eb2308f6d8dd3ecb567c5ea6d65a8cdb6acd15ef58f5d034fb6b87cbd5ed957"
+    },
+    {
+      "path": "docs/images/wiring/ec11-pinout.png",
+      "bytes": 104131,
+      "sha256": "619afa0852fc72a6585029f284eb85ef16a9fc3ec090d00b89cba549f841e354"
+    },
+    {
+      "path": "docs/images/wiring/ec11-hardware.png",
+      "bytes": 256947,
+      "sha256": "b6e0f3d59d3bfcbecefe9e91ace5e7c682304b04182752c88e48014c709e39bd"
+    },
+    {
+      "path": "tools/render-wiring-guide.py",
+      "bytes": 14144,
+      "sha256": "c7a4a80c0b2df778152c030123a9bc3f4b71b6878c31883ce95ff55fbd132e0a"
+    },
+    {
+      "path": "tools/render-wiring-hardware.py",
+      "bytes": 8067,
+      "sha256": "bc3e8b78c0a965c7ebe0377297bb8b93e22681076bde437cfc6238d2f5189c4f"
+    },
+    {
+      "path": "tools/check-wiring-guide.py",
+      "bytes": 5502,
+      "sha256": "095df780e8193b0f918e4b08ba9c4d49a23f3351891b565be4a2ecff4abe0181"
+    },
+    {
+      "path": "docs/verification/wiring-guide/checks.json",
+      "bytes": 3391,
+      "sha256": "e4e098f93a1c1597f92350e6ee95e706a0692172f0dfbbecf2a8efdc6a0a4991"
+    },
+    {
+      "path": "tools/check-encoder.py",
+      "bytes": 5649,
+      "sha256": "672d3e5828e14e6b5125994d8bfb117fd0d0db9bf6a772378f00cadd4fcd6868"
+    },
+    {
+      "path": "tools/bench/test_encoder.py",
+      "bytes": 1202,
+      "sha256": "b57ca01d8fc78e5bae0f62687da1cc2e74ec4ef892be5c557f0c71ad0d5bb1de"
+    },
+    {
+      "path": "firmware/icom_ctcss/control.cpp",
+      "bytes": 3826,
+      "sha256": "cb5a0fd6e0d263065b04e1644b2b607bc7fa6520d4ebf76c6bad5d649d9cdc72"
+    },
+    {
+      "path": "firmware/icom_ctcss/config.h",
+      "bytes": 1334,
+      "sha256": "7472cf7ed38a3d3cf948b44324eef299adeb926d7e1d6db42c8d3080f6cd8252"
+    },
+    {
+      "path": "firmware/radio_standin/Core/Src/encoder_monitor.c",
+      "bytes": 2879,
+      "sha256": "6ff3055832cbdc87148c53fe2df4e353545bf543a406a627855fa371ff9bb45d"
+    },
+    {
+      "path": "firmware/radio_standin/Core/Src/standin.c",
+      "bytes": 9453,
+      "sha256": "4c140fdb02962819993dfb70573c1f07d098f7584e3ef255bab260f94fb86b21"
+    }
+  ]
+}

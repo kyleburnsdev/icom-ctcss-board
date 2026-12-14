@@ -1,0 +1,117 @@
+{
+  "revision": "LP1",
+  "units": "mm",
+  "enclosure": "C1, identified from the user's assembled-enclosure photo",
+  "native_c1": "mechanical/enclosure/c1/ctcss-c1.FCStd",
+  "pcb_size": [
+    36,
+    26
+  ],
+  "pcb_thickness": 1.5,
+  "stock": "Makera single-sided 1.5 mm FR4 blank; 150 x 100 stock held copper-up on sacrificial backing, no jig",
+  "stock_source": "https://www.makera.com/products/1-5mm-blank-pcb-boards-1",
+  "stock_authority": "User selected Makera single-sided blank and explicitly skipped jig; manufacturer specifies 1.5 mm",
+  "board_origin_kicad": [
+    50,
+    50
+  ],
+  "board_to_panel_local": "C1 x = PCB local x + 101; C1 y = 87 - PCB local y. PCB local view is F.Cu/component side facing the panel; rear/solder view mirrors X once.",
+  "led_centers": {
+    "D1": [
+      5,
+      13
+    ],
+    "D2": [
+      31,
+      13
+    ]
+  },
+  "mount_centers": {
+    "H1": [
+      18,
+      5
+    ],
+    "H2": [
+      18,
+      21
+    ]
+  },
+  "mount_drill": 3.4,
+  "mount_copper_keepout_radius": 3.25,
+  "led_lead_pitch": 2.54,
+  "led_drill": 1.0,
+  "led_pad_diameter": 1.8,
+  "wire_drill": 1.2,
+  "wire_pad_diameter": 3.0,
+  "wire_pads": {
+    "J1": [
+      11,
+      21
+    ],
+    "J2": [
+      5,
+      21
+    ],
+    "J3": [
+      31,
+      21
+    ],
+    "J4": [
+      25,
+      21
+    ]
+  },
+  "connections": {
+    "J1": [
+      "D1",
+      "2",
+      "PTT_A",
+      "J6-1"
+    ],
+    "J2": [
+      "D1",
+      "1",
+      "PTT_K",
+      "J6-2"
+    ],
+    "J3": [
+      "D2",
+      "2",
+      "BYP_A",
+      "J6-3"
+    ],
+    "J4": [
+      "D2",
+      "1",
+      "BYP_K",
+      "J6-4"
+    ]
+  },
+  "keeper_rear_z": -8.5,
+  "led_flange_rear_z": -1.6,
+  "pcb_front_z": -8.5,
+  "pcb_rear_z": -10.0,
+  "keeper_bridge_thickness": 3.0,
+  "keeper_lead_passage_diameter": 4.5,
+  "screw_length": 8.0,
+  "remaining_screw_engagement": 3.5,
+  "led_body_to_pcb_standoff": 6.9,
+  "trace_width": 0.8,
+  "minimum_clearance": 0.5,
+  "carrier_size": [
+    150,
+    100
+  ],
+  "carrier_kicad_origin": [
+    50,
+    50
+  ],
+  "product_kicad_origin_on_carrier": [
+    107,
+    87
+  ],
+  "carrier_panel_transform": "Native stock K to copper-up CAM: Cx = 200 - Kx, Cy = 150 - Ky. Origin is lower-left of copper-up blank; no jig offset, physical flip, or registration pins.",
+  "registration_holes_panel": [],
+  "registration_keepout_beyond_hole": 0,
+  "physical_acceptance": "pending"
+}

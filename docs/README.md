@@ -1,5 +1,10 @@
 # Icom IC-229H selectable CTCSS/PL interface
 
+For a single-sided two-LED board using the **existing printed C1 keeper**, use
+the [LP1 fabrication and assembly guide](led-keeper-lp1-guide.md),
+[native KiCad project](../electronics/led-keeper-lp1/README.md) and
+[manufacturing package](../manufacturing/led-keeper-lp1/README.md).
+
 For the corrected LCD fit, print the [L1 screen-only retest](../manufacturing/lcd-fit/README.md)
 first. It uses the user's 9.13 mm bezel projection and corrected mounting/window
 datums; see the [fit findings](lcd-fit-correction.md) before a full panel.

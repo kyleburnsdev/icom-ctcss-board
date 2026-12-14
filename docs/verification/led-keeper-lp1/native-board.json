@@ -1,0 +1,393 @@
+{
+  "kicad": "10.0.0",
+  "thickness_mm": 1.5,
+  "footprints": {
+    "H2": {
+      "position": [
+        68.0,
+        71.0
+      ],
+      "uuid": "1940fcef-e243-40df-bcc7-e8b9950624d9",
+      "schematic_path": "/c7c53844-510f-48bb-900e-213d1cd8a6f0",
+      "pads": [
+        {
+          "number": "",
+          "net": "",
+          "position": [
+            68.0,
+            71.0
+          ],
+          "drill": 3.4,
+          "size": [
+            3.4,
+            3.4
+          ],
+          "front_copper": true,
+          "bottom_copper": true,
+          "front_flash": false,
+          "bottom_flash": false,
+          "npth": true
+        }
+      ]
+    },
+    "D2": {
+      "position": [
+        81.0,
+        63.0
+      ],
+      "uuid": "2340d834-04b6-44af-a869-c45c61c6c120",
+      "schematic_path": "/5002b6bd-66cd-4684-bb33-48e099ac28cb",
+      "pads": [
+        {
+          "number": "1",
+          "net": "/BYP_K",
+          "position": [
+            79.73,
+            63.0
+          ],
+          "drill": 1.0,
+          "size": [
+            1.8,
+            1.8
+          ],
+          "front_copper": true,
+          "bottom_copper": true,
+          "front_flash": false,
+          "bottom_flash": true,
+          "npth": false
+        },
+        {
+          "number": "2",
+          "net": "/BYP_A",
+          "position": [
+            82.27,
+            63.0
+          ],
+          "drill": 1.0,
+          "size": [
+            1.8,
+            1.8
+          ],
+          "front_copper": true,
+          "bottom_copper": true,
+          "front_flash": false,
+          "bottom_flash": true,
+          "npth": false
+        }
+      ]
+    },
+    "J2": {
+      "position": [
+        55.0,
+        71.0
+      ],
+      "uuid": "541a66fb-8400-426f-a0ac-70240e44ad94",
+      "schematic_path": "/276ca8ff-30df-4609-87da-7678275375a1",
+      "pads": [
+        {
+          "number": "1",
+          "net": "/PTT_K",
+          "position": [
+            55.0,
+            71.0
+          ],
+          "drill": 1.2,
+          "size": [
+            3.0,
+            3.0
+          ],
+          "front_copper": true,
+          "bottom_copper": true,
+          "front_flash": false,
+          "bottom_flash": true,
+          "npth": false
+        }
+      ]
+    },
+    "H1": {
+      "position": [
+        68.0,
+        55.0
+      ],
+      "uuid": "c1bd46c6-12f9-494c-9451-23772f22df8b",
+      "schematic_path": "/3da35940-fd02-4369-8512-3349a4ee1c96",
+      "pads": [
+        {
+          "number": "",
+          "net": "",
+          "position": [
+            68.0,
+            55.0
+          ],
+          "drill": 3.4,
+          "size": [
+            3.4,
+            3.4
+          ],
+          "front_copper": true,
+          "bottom_copper": true,
+          "front_flash": false,
+          "bottom_flash": false,
+          "npth": true
+        }
+      ]
+    },
+    "J3": {
+      "position": [
+        81.0,
+        71.0
+      ],
+      "uuid": "c9c1bd97-e9a5-45d2-a297-223941c89f8f",
+      "schematic_path": "/4ad23a91-b773-46a8-a31c-2c08c66bcab5",
+      "pads": [
+        {
+          "number": "1",
+          "net": "/BYP_A",
+          "position": [
+            81.0,
+            71.0
+          ],
+          "drill": 1.2,
+          "size": [
+            3.0,
+            3.0
+          ],
+          "front_copper": true,
+          "bottom_copper": true,
+          "front_flash": false,
+          "bottom_flash": true,
+          "npth": false
+        }
+      ]
+    },
+    "J4": {
+      "position": [
+        75.0,
+        71.0
+      ],
+      "uuid": "e320edea-d8fe-4195-8963-fee2ddb932a6",
+      "schematic_path": "/42e97670-de9e-4f4e-a117-19394c33eaa1",
+      "pads": [
+        {
+          "number": "1",
+          "net": "/BYP_K",
+          "position": [
+            75.0,
+            71.0
+          ],
+          "drill": 1.2,
+          "size": [
+            3.0,
+            3.0
+          ],
+          "front_copper": true,
+          "bottom_copper": true,
+          "front_flash": false,
+          "bottom_flash": true,
+          "npth": false
+        }
+      ]
+    },
+    "D1": {
+      "position": [
+        55.0,
+        63.0
+      ],
+      "uuid": "ecd5778a-e6bf-4f22-a00c-1895395a8217",
+      "schematic_path": "/c1029dc8-1474-4eab-b28d-d3912cbf37d7",
+      "pads": [
+        {
+          "number": "1",
+          "net": "/PTT_K",
+          "position": [
+            53.73,
+            63.0
+          ],
+          "drill": 1.0,
+          "size": [
+            1.8,
+            1.8
+          ],
+          "front_copper": true,
+          "bottom_copper": true,
+          "front_flash": false,
+          "bottom_flash": true,
+          "npth": false
+        },
+        {
+          "number": "2",
+          "net": "/PTT_A",
+          "position": [
+            56.27,
+            63.0
+          ],
+          "drill": 1.0,
+          "size": [
+            1.8,
+            1.8
+          ],
+          "front_copper": true,
+          "bottom_copper": true,
+          "front_flash": false,
+          "bottom_flash": true,
+          "npth": false
+        }
+      ]
+    },
+    "J1": {
+      "position": [
+        61.0,
+        71.0
+      ],
+      "uuid": "fd41cbcc-4f7e-4b1d-98d0-857327bfd993",
+      "schematic_path": "/35c85839-387f-4a3c-87f4-210a82d7854f",
+      "pads": [
+        {
+          "number": "1",
+          "net": "/PTT_A",
+          "position": [
+            61.0,
+            71.0
+          ],
+          "drill": 1.2,
+          "size": [
+            3.0,
+            3.0
+          ],
+          "front_copper": true,
+          "bottom_copper": true,
+          "front_flash": false,
+          "bottom_flash": true,
+          "npth": false
+        }
+      ]
+    }
+  },
+  "tracks": [
+    {
+      "net": "/BYP_K",
+      "layer": "B.Cu",
+      "width": 0.8,
+      "start": [
+        75.0,
+        67.73
+      ],
+      "end": [
+        75.0,
+        71.0
+      ]
+    },
+    {
+      "net": "/BYP_K",
+      "layer": "B.Cu",
+      "width": 0.8,
+      "start": [
+        79.73,
+        63.0
+      ],
+      "end": [
+        75.0,
+        67.73
+      ]
+    },
+    {
+      "net": "/BYP_A",
+      "layer": "B.Cu",
+      "width": 0.8,
+      "start": [
+        82.27,
+        63.0
+      ],
+      "end": [
+        82.27,
+        69.73
+      ]
+    },
+    {
+      "net": "/BYP_A",
+      "layer": "B.Cu",
+      "width": 0.8,
+      "start": [
+        82.27,
+        69.73
+      ],
+      "end": [
+        81.0,
+        71.0
+      ]
+    },
+    {
+      "net": "/PTT_K",
+      "layer": "B.Cu",
+      "width": 0.8,
+      "start": [
+        53.73,
+        63.0
+      ],
+      "end": [
+        53.73,
+        69.73
+      ]
+    },
+    {
+      "net": "/PTT_K",
+      "layer": "B.Cu",
+      "width": 0.8,
+      "start": [
+        53.73,
+        69.73
+      ],
+      "end": [
+        55.0,
+        71.0
+      ]
+    },
+    {
+      "net": "/PTT_A",
+      "layer": "B.Cu",
+      "width": 0.8,
+      "start": [
+        61.0,
+        67.73
+      ],
+      "end": [
+        61.0,
+        71.0
+      ]
+    },
+    {
+      "net": "/PTT_A",
+      "layer": "B.Cu",
+      "width": 0.8,
+      "start": [
+        56.27,
+        63.0
+      ],
+      "end": [
+        61.0,
+        67.73
+      ]
+    }
+  ],
+  "rule_areas": [
+    {
+      "name": "H2_screw_head_copper_clearance",
+      "rule_area": true,
+      "pads": true,
+      "tracks": true,
+      "vias": true,
+      "zones": true,
+      "footprints": false
+    },
+    {
+      "name": "H1_screw_head_copper_clearance",
+      "rule_area": true,
+      "pads": true,
+      "tracks": true,
+      "vias": true,
+      "zones": true,
+      "footprints": false
+    }
+  ],
+  "source_sha256": "8f574ac5c6bb7922a73e89fa90378a8588cca5188ead979466fef4a4ec2dbfee"
+}

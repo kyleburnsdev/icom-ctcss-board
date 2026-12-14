@@ -43,3 +43,35 @@ tools/grove-lcd-v4.py -text
 tools/render-grove-lcd-fit.py -text
 tools/prepare-lcd-fit.py -text
 manufacturing/lcd-fit/** -text
+
+# LP1 native PCB and verification identities must survive checkout byte-for-byte.
+electronics/led-keeper-lp1/** -text
+manufacturing/led-keeper-lp1/** -text
+docs/verification/led-keeper-lp1/** -text
+docs/led-keeper-lp1-guide.md -text
+tools/finish-led-keeper-pcb.py -text
+tools/check-led-keeper-fit.py -text
+tools/verify-render-led-keeper.py -text
+docs/led-keeper-lp1-cam-guide.md -text
+tools/prepare-led-keeper-cam.py -text
+tools/build-led-keeper-cam.py -text
+tools/verify-led-keeper-cam.py -text
+docs/images/led-keeper-lp1/*.svg binary
+tools/verify-pcb-cam.py -text
+
+# Preserve recorded encoder capture and wiring evidence on Windows checkouts.
+docs/verification/encoder-pin-identification/** -text
+docs/verification/assembled-ui/** -text
+docs/final-product-wiring-guide.md -text
+docs/encoder-identification-guide.md -text
+docs/reference/final-product-wire-list.csv -text
+docs/verification/wiring-guide/** -text
+firmware/radio_standin/Core/Src/encoder_monitor.c -text
+firmware/radio_standin/Core/Inc/encoder_monitor.h -text
+firmware/radio_standin/Core/Src/standin.c -text
+firmware/radio_standin/CMakeLists.txt -text
+tools/check-encoder.py -text
+tools/bench/test_encoder.py -text
+tools/check-wiring-guide.py -text
+tools/render-wiring-guide.py -text
+tools/render-wiring-hardware.py -text

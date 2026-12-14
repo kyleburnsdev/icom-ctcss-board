@@ -8,6 +8,7 @@
 #include "usart.h"
 #include "iwdg.h"
 #include "pwm_capture.h"
+#include "encoder_monitor.h"
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -56,6 +57,7 @@ static void drive(uint8_t bit,bool pressed) {
   if (pressed) commanded|=1U<<bit; else commanded&=~(1U<<bit);
 }
 void Standin_Release(void) {
+  EncoderMonitor_Stop();
   for (uint8_t i=0;i<5;++i) drive(i,false);
   armed=false; awaiting_edge=false; latency_valid=false; bouncing=false;
 }
@@ -101,6 +103,14 @@ static void command(void) {
   unsigned long value;
   last_command_ms=HAL_GetTick();
   if (!strcmp(line,"ID")) reply("STANDIN1 phase=1 board=NUCLEO-F767ZI clock_hz=96000000 tick_hz=1000000\n");
+  else if (!strncmp(line,"ENCODER START ",14) && number(line+14,&value) && value>=100 && value<=90000 && !EncoderMonitor_Active()) {
+    Standin_Release(); measuring=false; EncoderMonitor_Start((uint32_t)value);
+    reply("OK encoder inputs left=PE9 right=PE11 switch=PD14 pullup=3V3 sample_us=100\n");
+  }
+  else if (!strcmp(line,"ENCODER STATUS")) { EncoderMonitor_Status(tx,sizeof tx); reply(tx); }
+  else if (!strcmp(line,"ENCODER EVENTS")) { EncoderMonitor_Events(tx,sizeof tx); reply(tx); }
+  else if (!strcmp(line,"ENCODER STOP")) { EncoderMonitor_Stop(); reply("OK encoder stopped\n"); }
+  else if (EncoderMonitor_Active() && strcmp(line,"STOP")) reply("ERR encoder monitor active\n");
   else if (!strcmp(line,"STOP")) { Standin_Release(); measuring=false; reply("OK stopped\n"); }
   else if (!strcmp(line,"ARM")) { Standin_Release(); armed=true; reply("OK armed lease_ms=5000\n"); }
   else if (!strcmp(line,"STATUS")) {
@@ -146,6 +156,7 @@ static void report_measurement(void) {
 }
 void Standin_Poll(void) {
   HAL_IWDG_Refresh(&hiwdg);
+  EncoderMonitor_Poll();
   uint32_t now=micros_now(), elapsed=now-previous_poll_us; previous_poll_us=now;
   if (elapsed>max_poll_us) max_poll_us=elapsed;
   if (bouncing && (int32_t)(now-bounce_due_us)>=0) {

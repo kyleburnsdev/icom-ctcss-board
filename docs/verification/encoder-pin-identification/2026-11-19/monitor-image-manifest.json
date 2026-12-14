@@ -1,0 +1,57 @@
+{
+  "build": "Release; Arm GNU 13.2.Rel1; STM32CubeProgrammer 2.21.0 download verified",
+  "offline_tests": 5,
+  "encoder_physical_capture": "pending",
+  "files": [
+    {
+      "path": "firmware/radio_standin/Core/Src/encoder_monitor.c",
+      "bytes": 2879,
+      "sha256": "6ff3055832cbdc87148c53fe2df4e353545bf543a406a627855fa371ff9bb45d"
+    },
+    {
+      "path": "firmware/radio_standin/Core/Inc/encoder_monitor.h",
+      "bytes": 442,
+      "sha256": "b28510079def45cd5b400fd50329a9e4fdafe7159d781993bbd7faafad8f1545"
+    },
+    {
+      "path": "firmware/radio_standin/Core/Src/standin.c",
+      "bytes": 9453,
+      "sha256": "4c140fdb02962819993dfb70573c1f07d098f7584e3ef255bab260f94fb86b21"
+    },
+    {
+      "path": "firmware/radio_standin/CMakeLists.txt",
+      "bytes": 2263,
+      "sha256": "4e931728a51d88fd0eb6dfd3d54f6656bf7dc0b99cbe5e94826c2feff5055797"
+    },
+    {
+      "path": "tools/check-encoder.py",
+      "bytes": 5649,
+      "sha256": "672d3e5828e14e6b5125994d8bfb117fd0d0db9bf6a772378f00cadd4fcd6868"
+    },
+    {
+      "path": "tools/bench/test_encoder.py",
+      "bytes": 1202,
+      "sha256": "b57ca01d8fc78e5bae0f62687da1cc2e74ec4ef892be5c557f0c71ad0d5bb1de"
+    },
+    {
+      "path": "docs/encoder-identification-guide.md",
+      "bytes": 4785,
+      "sha256": "f4911af26312bed657425dbbfde4218bb8eecc79821145cb90a5f8814f24bf63"
+    },
+    {
+      "path": "docs/verification/encoder-pin-identification/2026-11-19/radio_standin.bin",
+      "bytes": 18972,
+      "sha256": "e848875693e23509dbad8b7344bb8ee26aa7ffefbe466d1502379949cca0f63d"
+    },
+    {
+      "path": "docs/verification/encoder-pin-identification/2026-11-19/radio_standin.hex",
+      "bytes": 53436,
+      "sha256": "7c884e4b176aa03e7e5917c530e4d18e82dd88f13634a9e6ccfc0705c890adfe"
+    },
+    {
+      "path": ".agent-scratch/encoder-identification-2026-11-19/nucleo-before.bin",
+      "bytes": 2097152,
+      "sha256": "d2313d1367f6f27628ccecedcc794d8746aecb7eed901932b72670496cfa5def"
+    }
+  ]
+}

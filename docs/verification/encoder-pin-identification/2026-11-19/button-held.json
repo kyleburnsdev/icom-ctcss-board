@@ -1,0 +1,430 @@
+{
+  "action": "switch",
+  "seconds": 2,
+  "transcript": [
+    {
+      "port": "COM5",
+      "command": "ID",
+      "reply": "STANDIN1 phase=1 board=NUCLEO-F767ZI clock_hz=96000000 tick_hz=1000000"
+    },
+    {
+      "port": "COM5",
+      "command": "STOP",
+      "reply": "OK stopped"
+    },
+    {
+      "port": "COM5",
+      "command": "STATUS",
+      "reply": "STATUS armed=0 drive=0 sense=3 latency_valid=0 latency_us=0 poll_us=2516 errors=0 bouncing=0 bounce_late_us=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER START 2000",
+      "reply": "OK encoder inputs left=PE9 right=PE11 switch=PD14 pullup=3V3 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=1 0:3"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=190 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=192 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=234 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=234 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=234 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=234 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=234 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=234 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=234 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=234 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=234 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=234 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=234 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=234 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=234 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=234 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=234 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=234 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=234 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=234 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=234 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=234 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=234 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=234 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=234 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=234 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=234 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=234 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=234 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=234 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=234 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=1 state=3 queued=0 lost=0 max_gap_us=235 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER EVENTS",
+      "reply": "ENC_EVENTS count=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=0 state=3 queued=0 lost=0 max_gap_us=235 sample_us=100"
+    },
+    {
+      "port": "COM5",
+      "command": "STOP",
+      "reply": "OK stopped"
+    },
+    {
+      "port": "COM5",
+      "command": "STATUS",
+      "reply": "STATUS armed=0 drive=0 sense=3 latency_valid=0 latency_us=0 poll_us=2516 errors=0 bouncing=0 bounce_late_us=0"
+    },
+    {
+      "port": "COM5",
+      "command": "ENCODER STATUS",
+      "reply": "ENC active=0 state=3 queued=0 lost=0 max_gap_us=235 sample_us=100"
+    }
+  ],
+  "events": [
+    {
+      "time_us": 0,
+      "state": 3
+    }
+  ],
+  "script_sha256": "672d3e5828e14e6b5125994d8bfb117fd0d0db9bf6a772378f00cadd4fcd6868",
+  "complete": true,
+  "cleanup_verified": true,
+  "identity": "STANDIN1 phase=1 board=NUCLEO-F767ZI clock_hz=96000000 tick_hz=1000000",
+  "before": {
+    "armed": 0,
+    "drive": 0,
+    "sense": 3,
+    "latency_valid": 0,
+    "latency_us": 0,
+    "poll_us": 2516,
+    "errors": 0,
+    "bouncing": 0,
+    "bounce_late_us": 0
+  },
+  "capture_status": {
+    "active": 0,
+    "state": 3,
+    "queued": 0,
+    "lost": 0,
+    "max_gap_us": 235,
+    "sample_us": 100
+  },
+  "analysis": {
+    "positive_transitions": 0,
+    "negative_transitions": 0,
+    "net_transitions": 0,
+    "invalid_diagonals": 0,
+    "net_four_transition_cycles": 0.0,
+    "raw_switch_presses": 0,
+    "raw_switch_releases": 0,
+    "positive_definition": "left=A, right=B; 11->01->00->10->11",
+    "interpretation": "Direction requires operator-labelled motion; raw switch bounce can produce extra edges."
+  },
+  "after": {
+    "armed": 0,
+    "drive": 0,
+    "sense": 3,
+    "latency_valid": 0,
+    "latency_us": 0,
+    "poll_us": 2516,
+    "errors": 0,
+    "bouncing": 0,
+    "bounce_late_us": 0
+  },
+  "monitor_after": {
+    "active": 0,
+    "state": 3,
+    "queued": 0,
+    "lost": 0,
+    "max_gap_us": 235,
+    "sample_us": 100
+  }
+}

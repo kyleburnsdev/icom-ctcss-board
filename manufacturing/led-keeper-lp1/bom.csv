@@ -1,0 +1,7 @@
+Reference,Quantity,Item,Source_or_reuse,Requirement
+D1,1,Red two-lead 5 mm LED,Existing LED style or stocked single-color assortment,2.54 mm pitch; long leads; identify A/K before soldering
+D2,1,Green two-lead 5 mm LED,Existing LED style or stocked single-color assortment,2.54 mm pitch; long leads; identify A/K before soldering
+PCB,1,LP1 36 x 26 x 1.5 mm,Makera single-sided FR4 blank,Copper toward enclosure interior
+Keeper,1,Existing printed C1 LED keeper,Reuse,No drilling or reprinting
+Fasteners,2,M3 x 8 socket-head cap screws,Reuse existing keeper screws,Through PCB plus 3 mm keeper; calculated 3.5 mm engagement
+Harness,1,Existing four-wire 26 AWG J6 harness,Reuse,Red / black / green / black; solder directly to J1-J4

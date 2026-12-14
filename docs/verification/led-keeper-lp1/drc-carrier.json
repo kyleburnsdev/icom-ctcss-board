@@ -1,0 +1,6 @@
+{
+  "violations": [],
+  "unconnected_items": [],
+  "schematic_parity": null,
+  "schematic_parity_diagnostic": "kicad-cli reported \"Failed to fetch schematic netlist for parity tests\" for C:/src/personal-repos/icom-ctcss-board/electronics/led-keeper-lp1/led-keeper-lp1-carrier.kicad_pcb: the parity test reads the project's root schematic C:/src/personal-repos/icom-ctcss-board/electronics/led-keeper-lp1/led-keeper-lp1-carrier.kicad_sch (which does not exist), so the empty parity result it wrote is not a checked zero"
+}

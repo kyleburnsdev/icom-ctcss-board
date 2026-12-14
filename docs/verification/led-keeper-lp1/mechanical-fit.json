@@ -1,0 +1,139 @@
+{
+  "source": "FreeCAD 1.1 saved native C1 and native KiCad pad readback",
+  "c1_sha256": "01b35a2fd2fdec32e3970337acb5a1387a50f41fd5dad3a3f6c65392ecbe7b46",
+  "pcb_sha256": "8f574ac5c6bb7922a73e89fa90378a8588cca5188ead979466fef4a4ec2dbfee",
+  "board_size_mm": [
+    36,
+    26,
+    1.5
+  ],
+  "holes_c1_panel_local": [
+    [
+      "H2",
+      "",
+      119.0,
+      66.0,
+      3.4
+    ],
+    [
+      "D2",
+      "1",
+      130.73000000000002,
+      74.0,
+      1.0
+    ],
+    [
+      "D2",
+      "2",
+      133.26999999999998,
+      74.0,
+      1.0
+    ],
+    [
+      "J2",
+      "1",
+      106.0,
+      66.0,
+      1.2
+    ],
+    [
+      "H1",
+      "",
+      119.0,
+      82.0,
+      3.4
+    ],
+    [
+      "J3",
+      "1",
+      132.0,
+      66.0,
+      1.2
+    ],
+    [
+      "J4",
+      "1",
+      126.0,
+      66.0,
+      1.2
+    ],
+    [
+      "D1",
+      "1",
+      104.72999999999999,
+      74.0,
+      1.0
+    ],
+    [
+      "D1",
+      "2",
+      107.27000000000001,
+      74.0,
+      1.0
+    ],
+    [
+      "J1",
+      "1",
+      112.0,
+      66.0,
+      1.2
+    ]
+  ],
+  "keeper_intersection_mm3": 0.0,
+  "panel_intersection_mm3": 0.0,
+  "keeper_contact_distance_mm": 1.0048591735576161e-14,
+  "lead_passage_checks": [
+    {
+      "ref": "D1",
+      "center": [
+        106,
+        74
+      ],
+      "pitch_mm": 2.54,
+      "lead_diameter_envelope_mm": 0.8,
+      "keeper_intersections_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "ref": "D2",
+      "center": [
+        132,
+        74
+      ],
+      "pitch_mm": 2.54,
+      "lead_diameter_envelope_mm": 0.8,
+      "keeper_intersections_mm3": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "mount_checks": [
+    {
+      "ref": "H1",
+      "center": [
+        119,
+        82
+      ],
+      "M3_shank_intersection_mm3": 0.0
+    },
+    {
+      "ref": "H2",
+      "center": [
+        119,
+        66
+      ],
+      "M3_shank_intersection_mm3": 0.0
+    }
+  ],
+  "screw_engagement_mm": 3.5,
+  "led_body_to_board_mm": 6.9,
+  "physical_fit": "pending",
+  "other_installed_intersections_mm3": {
+    "Base": 0.0,
+    "SlidingCover": 0.0
+  },
+  "existing_c1_file_unchanged": true
+}

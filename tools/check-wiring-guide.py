@@ -79,7 +79,7 @@ files=['electronics/icom-ctcss-board.kicad_pcb','electronics/icom-ctcss-board.ki
        'docs/verification/wiring-guide/schematic.net','tools/render-wiring-guide.py',
        'tools/check-wiring-guide.py','tools/render-wiring-hardware.py']
 files += [p.relative_to(root).as_posix() for p in sorted((root/'docs/images/wiring').glob('*.png'))]
-report=dict(date='2026-11-16',result='pass',header_positions_checked=count,
+report=dict(date='2026-11-19',result='pass',header_positions_checked=count,
     populated_board_contacts=30,local_encoder_jumpers=1,csv_rows=32,
     local_guide_links_and_anchors_checked=links,figures=len(list((root/'docs/images/wiring').glob('*.png'))),
     checks=['All CSV header nets match retained Konnect saved-PCB pads and Eeschema exported netlist',
@@ -88,7 +88,7 @@ report=dict(date='2026-11-16',result='pass',header_positions_checked=count,
             'Every row represented in guide; J3-4 empty; local encoder jumper included',
             'Guide local links and anchors resolve'],
     tool='Eeschema 10.0.0 netlist export via Konnect; Python documentation checks; Pillow 12.0.0',
-    physical_checks='Not run: harness construction, adapter mapping, encoder contacts, power/radio/mechanical acceptance',
+    physical_checks='Encoder contacts/direction measured separately in docs/verification/encoder-pin-identification/2026-11-19; this checker does not repeat physical tests. Harness construction, adapter mapping, full-load/radio/mechanical acceptance remain outside this check.',
     sha256={f:hashlib.sha256((root/f).read_bytes()).hexdigest() for f in files})
 (out/'checks.json').write_text(json.dumps(report,indent=2)+'\n')
 print(json.dumps({k:v for k,v in report.items() if k!='sha256'},indent=2))

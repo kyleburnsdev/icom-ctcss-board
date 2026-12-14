@@ -138,6 +138,14 @@ actually flashed as well; source hashes alone cannot prove a device's contents.
 
 ## USB protocols (115200, 8-N-1, newline; no terminal echo required)
 
+The NUCLEO also supports a standalone input-only encoder monitor; see
+[wiring and capture instructions](../docs/encoder-identification-guide.md).
+`ENCODER START 100` … `ENCODER START 90000` selects duration in ms.
+`ENCODER STATUS`, `ENCODER EVENTS` and `ENCODER STOP` inspect/drain/stop it.
+Ordinary drive commands are rejected while monitoring; `STOP` always releases
+drives and stops monitoring. Runtime pull-ups on existing sense inputs leave
+CubeMX startup assignments unchanged.
+
 Pro Micro production accepts `STATUS`. Values `saved` and `active` are tenths
 of Hz; `tx` means the commanded D8 state, not measured RF. `loop_us` is the
 largest observed main-loop gap since reset. `reset` is MCUSR **after the

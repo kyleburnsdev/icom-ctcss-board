@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "project": "led-keeper",
+  "revision": "LP1",
+  "items": [
+    {
+      "category": "electronics",
+      "id": "5mm-single-color-led-assortment",
+      "quantity": 2,
+      "unit": "each",
+      "requires": {
+        "package": "5 mm round through-hole, two leads"
+      }
+    },
+    {
+      "category": "stock",
+      "id": "makera-single-sided-pcb-150x100x1-5",
+      "quantity": 1,
+      "unit": "sheet",
+      "requires": {
+        "material": "FR4",
+        "thickness_mm": 1.5
+      },
+      "required_dimensions_mm": [
+        150,
+        100,
+        1.5
+      ]
+    },
+    {
+      "category": "tooling",
+      "id": "makera-metal-engraving-30deg-0-2",
+      "quantity": 1,
+      "unit": "each",
+      "requires": {}
+    },
+    {
+      "category": "tooling",
+      "id": "makera-tin-corn-0-8x5-5",
+      "quantity": 1,
+      "unit": "each",
+      "requires": {}
+    }
+  ],
+  "operations": [
+    {
+      "id": "planned-local-pcb",
+      "machine": "makera-carvera-air",
+      "process": "pcb_isolation_milling",
+      "material": "FR4",
+      "work_envelope_mm": [
+        150,
+        100,
+        20
+      ],
+      "uses": [
+        {
+          "category": "stock",
+          "id": "makera-single-sided-pcb-150x100x1-5"
+        },
+        {
+          "category": "tooling",
+          "id": "makera-metal-engraving-30deg-0-2"
+        },
+        {
+          "category": "tooling",
+          "id": "makera-tin-corn-0-8x5-5"
+        }
+      ]
+    }
+  ]
+}

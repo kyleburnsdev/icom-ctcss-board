@@ -1,0 +1,101 @@
+{
+  "scope": "Native reopen and posted Carvera NC; ideal cutter sweep and nominal stock/backing. No machine, actual holder, runout or controller preview.",
+  "post_sha256": "a5a10005b6e40caf6563937c328f2e99da168805fc7f819948e72bf8c2c8b115",
+  "native_cam_sha256": "884d3dca7823055baafe34232948435869c8d6d17f9bb2ca36e22751c7a68dd4",
+  "no_jig": true,
+  "physical_flip": false,
+  "registration_holes": 0,
+  "files": {
+    "10-copper-isolation.nc": {
+      "sha256": "c2d530310ef66c7246f0c701f99a3f303fb71cca9ad1e60723eecc5e0cdee95b",
+      "bounds_mm": {
+        "X": [
+          59.63011,
+          90.37
+        ],
+        "Y": [
+          40.3005,
+          51.1
+        ],
+        "Z": [
+          -0.1,
+          15.0
+        ]
+      },
+      "tool_changes": [
+        2
+      ],
+      "motion_count": 1554,
+      "metric_absolute_G54": true,
+      "clearance_before_tool_change_mm": 15,
+      "spindle_rpm": 12000,
+      "ending": "M5 / G0 Z15 / M30",
+      "feed_motion_minutes_estimate": 1.4444892436420889,
+      "posted_cutter_overlap_with_retained_copper_mm2": 0.0
+    },
+    "50-component-and-mount-holes.nc": {
+      "sha256": "97c8bc722c361ae3562f07fd1be67c7d55ea29855a5399f233fb68c16a56b78c",
+      "bounds_mm": {
+        "X": [
+          60.63,
+          89.37
+        ],
+        "Y": [
+          40.70219806792895,
+          59.297600533328364
+        ],
+        "Z": [
+          -1.65,
+          15.0
+        ]
+      },
+      "tool_changes": [
+        3
+      ],
+      "motion_count": 1353,
+      "metric_absolute_G54": true,
+      "clearance_before_tool_change_mm": 15,
+      "spindle_rpm": 12000,
+      "ending": "M5 / G0 Z15 / M30",
+      "feed_motion_minutes_estimate": 5.39256288428063,
+      "all_10_holes_reached_final_depth": true,
+      "cutter_sweep_outside_hole_allowance_mm2": 0.0
+    },
+    "60-tabbed-separation.nc": {
+      "sha256": "40dd8589077a99f9e8a5a07c8f389a2de86a973ecf52c822aa676a9b25959352",
+      "bounds_mm": {
+        "X": [
+          56.6,
+          93.4
+        ],
+        "Y": [
+          36.6,
+          63.4
+        ],
+        "Z": [
+          -1.65,
+          15.0
+        ]
+      },
+      "tool_changes": [
+        3
+      ],
+      "motion_count": 87,
+      "metric_absolute_G54": true,
+      "clearance_before_tool_change_mm": 15,
+      "spindle_rpm": 12000,
+      "ending": "M5 / G0 Z15 / M30",
+      "feed_motion_minutes_estimate": 2.7111847880931927,
+      "tabs": {
+        "count": 2,
+        "retained_width_mm": 2,
+        "retained_substrate_mm": 0.5,
+        "cutter_center_plateau_span_mm": 2.8,
+        "plateau_Z_mm": -1
+      },
+      "base_profile_exported_twice": false
+    }
+  },
+  "ideal_backing_remaining_below_final_cut_mm": 2.85,
+  "physical_acceptance": "Controller preview, actual workholding/holder clearance, runout, isolation and fit remain pending."
+}

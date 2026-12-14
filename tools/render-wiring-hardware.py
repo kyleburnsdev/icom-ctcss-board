@@ -125,16 +125,16 @@ def ec():
     leader(ax,(-6,0,-3),'Mounting ear: no wire',(.00,.07))
     ax=setup(fig,[.49,.30,.49,.55],'Turn over: tabs face toward you',48,-65,11)
     ecbody(ax,True)
-    labels=[((-2.5,-5.3,6),'Outer rotation → J3-1, blue',(-.03,.32),'#2563c0'),
+    labels=[((-2.5,-5.3,6),'B rotation → J3-2, yellow',(-.03,.32),'#9c7d00'),
             ((0,-5.3,6),'Middle common → J3-5, black',(.05,.14),INK),
-            ((2.5,-5.3,6),'Outer → J3-2, yellow',(.55,.31),'#9c7d00'),
+            ((2.5,-5.3,6),'A → J3-1, blue',(.55,.31),'#2563c0'),
             ((-2.5,5.3,6),'Switch → ground jumper',(-.03,.94),INK),
             ((2.5,5.3,6),'Switch → J3-3, violet',(.52,.86),'#864cc4')]
     for point,label,where,color in labels:leader(ax,point,label,where,color)
     # Ground jumper rises clear of the body; it connects tabs, not mounting ears.
     ax.plot([0,0,-7,-7,-2.5],[-5.3,-7,-7,5.3,5.3],[6,7,7,7,6],color=INK,lw=2.8,zorder=100)
-    fig.text(.04,.25,'Three-terminal side: middle is the usual common; confirm it with the short meter check before soldering.',fontsize=14,fontweight='bold')
-    fig.text(.04,.19,'The two outer rotation leads can swap to set clockwise direction. The two push-switch leads are interchangeable.',fontsize=13)
+    fig.text(.04,.25,'Measured 2026-11-19: straight rear view, switches above, rotation row LEFT to RIGHT is B - C - A.',fontsize=14,fontweight='bold')
+    fig.text(.04,.19,'This sample: right A to J3-1 blue; left B to J3-2 yellow. The two push-switch leads are interchangeable.',fontsize=13)
     fig.text(.04,.13,'Fit one black local jumper from common to one switch terminal. J3-4 (+5 V) has NO contact or wire.',fontsize=14,fontweight='bold')
     fig.text(.04,.07,'No markings or photograph are needed: the guide explains how to identify the common and confirm switch closure.',fontsize=13)
     finish(fig);fig.savefig(OUT/'ec11-hardware.png',dpi=150,facecolor=BG);plt.close(fig)

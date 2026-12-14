@@ -19,7 +19,7 @@ BOLD = Path('C:/Windows/Fonts/arialbd.ttf')
 INK = '#172b3b'
 COLORS = {'White':'#82929e','Orange':'#d97706','Yellow':'#bd9900','Gray':'#737b85',
           'Blue':'#2563c0','Black':'#172b3b','Shield + black sleeve':'#586677',
-          'Violet':'#864cc4','Red':'#cc3344','Green':'#228550','None':'#aab1b8'}
+          'Violet':'#864cc4','Red':'#cc3344','Green':'#228550','Pink':'#dc72a3','Brown':'#88502c','None':'#aab1b8'}
 
 def font(size=26,bold=False):
     return ImageFont.truetype(str(BOLD if bold else FONT),size)
@@ -108,11 +108,11 @@ def mic():
             y=280+i*86;p=int(r['pin'])
             box(d,(offset,y-8,offset+96,y+45));text(d,offset+28,y,str(p),29,True)
             wire(d,offset+100,y+18,offset+475,y+18,r['color'])
-            label='Shield; 26 AWG pigtail' if p==7 else f'{r["color"]} / {r["awg"]} AWG'
+            label='Shield; 26 AWG pigtail' if p==7 and r['color']=='Shield + black sleeve' else f'{r["color"]} / {r["awg"]} AWG'
             text(d,offset+125,y-15,label,21)
             text(d,offset+495,y,f'{p}  {names[p]}',24,True)
     text(d,60,1010,'J1-5 = microphone switch input. J2-5 = transistor-controlled radio PTT output. Do not join them directly.',27,True)
-    text(d,60,1060,'Pin 1 uses shielded core; pin 7 carries shield/return. Keep pin 6 separate. No added metal-shell bond.',26)
+    text(d,60,1060,'J2 built: unshielded 24 AWG; pin 7 brown audio return. J1: shielded recommendation. Keep pin 6 separate.',25)
     save(im,'mic-radio.png')
 
 def encoder():
@@ -179,7 +179,7 @@ def gx16():
 
 def ec11_physical():
     im,d=canvas('EC11: recognize the rotation terminals and push-switch pair',
-        'Illustrative 3 + 2 terminal body. This is a reference layout, not an exact WWZMDiB terminal identification.',1800,1290)
+        'Tested owned EC11: project A/B mapping measured 2026-11-19. Body dimensions remain illustrative.',1800,1290)
     for cx,front in [(420,True),(1290,False)]:
         text(d,cx-330,165,'SHAFT / FRONT VIEW' if front else 'TERMINAL / REAR VIEW',31,True)
         text(d,cx-330,210,'Shaft points toward you' if front else 'Shaft points away from you',26)
@@ -194,7 +194,7 @@ def ec11_physical():
             box(d,(cx-113,430,cx+113,604),fill='#263a49')
             text(d,cx-73,485,'BACK',30,True,color='white')
         switches=[('S1','Violet','J3-3'),('S2','Black','to C')]
-        rotary=[('A*','Blue','J3-1'),('C*','Black','J3-5'),('B*','Yellow','J3-2')]
+        rotary=[('A','Blue','J3-1'),('C','Black','J3-5'),('B','Yellow','J3-2')]
         if not front:switches=switches[::-1];rotary=rotary[::-1]
         for i,(n,c,dest) in enumerate(switches):
             x=cx-100+i*200
@@ -207,12 +207,12 @@ def ec11_physical():
             wire(d,x,740,x,805,c)
             text(d,x-22,820,n,29,True);text(d,x-35,862,dest,23,True)
         if not front:
-            # C to S2 is the local jumper, routed outside the housing.
-            d.line((cx,740,cx,765,cx-290,765,cx-290,310,cx-100,310,cx-100,315),fill=INK,width=6)
+            # Route the insulated common jumper over the body, clear of A/B leads.
+            d.line((cx,740,cx,650,cx-290,650,cx-290,310,cx-100,310,cx-100,315),fill=INK,width=6)
             text(d,cx-310,945,'Black local C–S2 jumper; one ground crimp at J3-5',23,True)
     text(d,60,1010,'Two-terminal group: switch. Three-terminal group: rotation. Side ears: mechanical mounting only.',27,True)
-    text(d,60,1065,'*First identify C by meter. A/B are assigned here; swapping only A/B reverses selection direction.',26)
-    text(d,60,1120,'S1/S2 can exchange roles. Fit only after the measured terminal groups match this reference view.',26)
+    text(d,60,1065,'Measured rear view: LEFT = B, CENTER = common C, RIGHT = A. Clockwise means knob/front view.',26)
+    text(d,60,1120,'A/B are project wiring names for clockwise increase. S1/S2 may exchange roles. Test replacements separately.',26)
     text(d,60,1175,'J3-4 (+5 V) remains EMPTY. No wire goes to the metal body, shaft or mounting ears.',27,True)
     save(im,'ec11-pinout.png')
 

@@ -1,0 +1,35 @@
+{
+  "post": "tools\\post\\makera_legacy_post.py",
+  "post_sha256": "a5a10005b6e40caf6563937c328f2e99da168805fc7f819948e72bf8c2c8b115",
+  "post_source": "MakeraInc/CarveraProfiles de08a657bdc9c230a094dbdba792acd70bfcdf32",
+  "post_args": "--no-show-editor --precision 5 --preamble \"G90 G94\nG17\nG54\nM5\nG21\nG0 Z15\" --postamble \"M5\nG0 Z15\nM30\"",
+  "files": {
+    "10-copper-isolation.nc": {
+      "job": "Job10_CopperIsolation",
+      "operations": [
+        "IsolateFourIndependentNets"
+      ],
+      "commands": 1558,
+      "sha256": "c2d530310ef66c7246f0c701f99a3f303fb71cca9ad1e60723eecc5e0cdee95b"
+    },
+    "50-component-and-mount-holes.nc": {
+      "job": "Job50_ComponentAndMountHoles",
+      "operations": [
+        "Bore_1p0",
+        "Bore_1p2",
+        "PocketTwoM3ClearanceHoles"
+      ],
+      "commands": 1362,
+      "sha256": "97c8bc722c361ae3562f07fd1be67c7d55ea29855a5399f233fb68c16a56b78c"
+    },
+    "60-tabbed-separation.nc": {
+      "job": "Job60_TabbedSeparation",
+      "operations": [
+        "RetainTwoTabs"
+      ],
+      "commands": 88,
+      "sha256": "40dd8589077a99f9e8a5a07c8f389a2de86a973ecf52c822aa676a9b25959352"
+    }
+  },
+  "native_source_sha256": "884d3dca7823055baafe34232948435869c8d6d17f9bb2ca36e22751c7a68dd4"
+}

@@ -1,0 +1,144 @@
+{
+  "started_utc": "2026-11-19T21:04:48.648930+00:00",
+  "scope": "GX16 radio-side functional pin 2 positive, pin 6 negative; LCD/EC11/bypass attached; no test-point access or external rail measurement",
+  "selected_screening_limit_a": 0.1,
+  "requested_voltage_v": 8.0,
+  "supply_states": [
+    {
+      "utc": "2026-11-19T21:04:55.706073+00:00",
+      "voltage_target": 8.0,
+      "current_limit": 0.10000000149011612,
+      "enabled": true,
+      "voltage": 8.0,
+      "current": 0.05000000074505806,
+      "regulation": "CV",
+      "ocp_enabled": false,
+      "ovp_enabled": false
+    },
+    {
+      "utc": "2026-11-19T21:04:57.545214+00:00",
+      "voltage_target": 8.0,
+      "current_limit": 0.10000000149011612,
+      "enabled": true,
+      "voltage": 8.0,
+      "current": 0.04899999871850014,
+      "regulation": "CV",
+      "ocp_enabled": false,
+      "ovp_enabled": false
+    },
+    {
+      "utc": "2026-11-19T21:04:59.387497+00:00",
+      "voltage_target": 8.0,
+      "current_limit": 0.10000000149011612,
+      "enabled": true,
+      "voltage": 8.0,
+      "current": 0.04899999871850014,
+      "regulation": "CV",
+      "ocp_enabled": false,
+      "ovp_enabled": false
+    },
+    {
+      "utc": "2026-11-19T21:05:01.232113+00:00",
+      "voltage_target": 8.0,
+      "current_limit": 0.10000000149011612,
+      "enabled": true,
+      "voltage": 8.0,
+      "current": 0.04899999871850014,
+      "regulation": "CV",
+      "ocp_enabled": false,
+      "ovp_enabled": false
+    },
+    {
+      "utc": "2026-11-19T21:05:03.091514+00:00",
+      "voltage_target": 8.0,
+      "current_limit": 0.10000000149011612,
+      "enabled": true,
+      "voltage": 8.0,
+      "current": 0.04899999871850014,
+      "regulation": "CV",
+      "ocp_enabled": false,
+      "ovp_enabled": false
+    },
+    {
+      "utc": "2026-11-19T21:05:04.933423+00:00",
+      "voltage_target": 8.0,
+      "current_limit": 0.10000000149011612,
+      "enabled": true,
+      "voltage": 8.0,
+      "current": 0.04899999871850014,
+      "regulation": "CV",
+      "ocp_enabled": false,
+      "ovp_enabled": false
+    },
+    {
+      "utc": "2026-11-19T21:05:06.776145+00:00",
+      "voltage_target": 8.0,
+      "current_limit": 0.10000000149011612,
+      "enabled": true,
+      "voltage": 8.0,
+      "current": 0.04899999871850014,
+      "regulation": "CV",
+      "ocp_enabled": false,
+      "ovp_enabled": false
+    },
+    {
+      "utc": "2026-11-19T21:05:08.620708+00:00",
+      "voltage_target": 8.0,
+      "current_limit": 0.10000000149011612,
+      "enabled": true,
+      "voltage": 8.0,
+      "current": 0.04899999871850014,
+      "regulation": "CV",
+      "ocp_enabled": false,
+      "ovp_enabled": false
+    },
+    {
+      "utc": "2026-11-19T21:05:10.464305+00:00",
+      "voltage_target": 8.0,
+      "current_limit": 0.10000000149011612,
+      "enabled": true,
+      "voltage": 8.0,
+      "current": 0.04899999871850014,
+      "regulation": "CV",
+      "ocp_enabled": false,
+      "ovp_enabled": false
+    }
+  ],
+  "complete": true,
+  "shutdown_verified": true,
+  "operator_ui_observation": "Normal tone screen; stable until power-off",
+  "before": {
+    "voltage_target": 1.0,
+    "current_limit": 0.05000000074505806,
+    "enabled": false,
+    "voltage": 0.0,
+    "current": 0.0,
+    "regulation": "CC",
+    "ocp_enabled": true,
+    "ovp_enabled": false
+  },
+  "configured": {
+    "voltage_target": 8.0,
+    "current_limit": 0.10000000149011612,
+    "enabled": false,
+    "voltage": 0.0,
+    "current": 0.0,
+    "regulation": "CC",
+    "ocp_enabled": false,
+    "ovp_enabled": false
+  },
+  "enable_requested_utc": "2026-11-19T21:04:53.618053+00:00",
+  "final_state": {
+    "voltage_target": 8.0,
+    "current_limit": 0.10000000149011612,
+    "enabled": false,
+    "voltage": 0.0,
+    "current": 0.0,
+    "regulation": "CC",
+    "ocp_enabled": false,
+    "ovp_enabled": false
+  },
+  "output_off_readback_utc": "2026-11-19T21:05:13.004510+00:00",
+  "finished_utc": "2026-11-19T21:05:13.004510+00:00",
+  "interpretation": "Passed brief 8 V GX16 power-path / UI-startup screen. Supply telemetry remained CV at 8.0 V and approximately 49–50 mA; operator observed stable normal tone screen. No internal 5 V measurement, thermal qualification, radio-port supply validation, audio, PTT or other GX16-contact qualification."
+}

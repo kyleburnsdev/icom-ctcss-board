@@ -1,0 +1,33 @@
+{
+  "revision": "LP1",
+  "gerber_parser": "gerbonara 1.6.3",
+  "scope": "Export geometry/connectivity and saved native identities; no machine or physical test.",
+  "product": {
+    "copper_objects": 16,
+    "independent_connected_nets": 4,
+    "minimum_exported_copper_gap_mm": 0.7399999999999808,
+    "drill_count": 10,
+    "pad_flash_to_native_match": true,
+    "drill_to_native_match": true,
+    "closed_outline_segments": 4,
+    "screw_copper_exclusions": true,
+    "registration_holes": 0
+  },
+  "carrier": {
+    "copper_objects": 16,
+    "independent_connected_nets": 4,
+    "minimum_exported_copper_gap_mm": 0.7399999999999807,
+    "drill_count": 10,
+    "pad_flash_to_native_match": true,
+    "drill_to_native_match": true,
+    "closed_outline_segments": 4,
+    "screw_copper_exclusions": true,
+    "registration_holes": 0,
+    "product_instance_equivalence": true,
+    "schematic_parity": "Standalone carrier has no separate schematic; product parity passed, and every product UUID/pad/net translated exactly."
+  },
+  "front_copper_check": {
+    "objects": 0,
+    "sha256": "9dc029b3c05ffae2c6bb1bdc1020eeea7ad64f8f295c83f1eeb611fe2bba2d07"
+  }
+}
